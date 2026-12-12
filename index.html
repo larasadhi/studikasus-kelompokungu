@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studi Kasus Digital: Kafe "Koordinat Temaram" - Kelompok Ungu | Laras Adhi Anugrahayu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #faf5ff;
+            color: #2d2d2d;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        /* Header Identitas Studi Kasus Digital */
+        header {
+            background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 100%);
+            color: #ffffff;
+            padding: 20px 24px;
+            box-shadow: 0 4px 12px rgba(76, 29, 149, 0.2);
+        }
+        .header-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+        .badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+        .badge {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+        }
+        .badge.highlight {
+            background-color: #fef08a;
+            color: #4c1d95;
+            font-weight: 700;
+        }
+        h1 {
+            font-size: 1.45rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        .subtitle {
+            font-size: 0.9rem;
+            opacity: 0.92;
+            margin-top: 2px;
+        }
+        .creator-card {
+            background-color: rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            padding: 10px 16px;
+            border-radius: 10px;
+            text-align: right;
+            font-size: 0.82rem;
+        }
+        .creator-card span {
+            display: block;
+            opacity: 0.85;
+            font-size: 0.72rem;
+        }
+        .creator-card strong {
+            font-size: 0.92rem;
+            font-weight: 600;
+        }
+
+        /* Konten Utama & Viewer PDF */
+        main {
+            flex: 1;
+            max-width: 1000px;
+            width: 100%;
+            margin: 24px auto;
+            padding: 0 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .info-bar {
+            background-color: #ffffff;
+            border-left: 5px solid #7c3aed;
+            padding: 14px 18px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.88rem;
+        }
+        .btn-download {
+            background-color: #7c3aed;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-weight: 500;
+            font-size: 0.85rem;
+            transition: background 0.2s;
+        }
+        .btn-download:hover {
+            background-color: #5b21b6;
+        }
+        .pdf-wrapper {
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+            border: 1px solid #ede9fe;
+            height: 82vh;
+            min-height: 550px;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 8px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #ffffff;
+            border-top: 1px solid #ececec;
+            text-align: center;
+            padding: 16px;
+            font-size: 0.8rem;
+            color: #666666;
+            margin-top: auto;
+        }
+
+        @media (max-width: 640px) {
+            .creator-card {
+                text-align: left;
+                width: 100%;
+            }
+            h1 {
+                font-size: 1.2rem;
+            }
+            .pdf-wrapper {
+                height: 70vh;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div>
+                <div class="badges">
+                    <span class="badge highlight">KELOMPOK 5 (UNGU)</span>
+                    <span class="badge">Mata Pelajaran: Matematika</span>
+                    <span class="badge">SMA Kelas X</span>
+                </div>
+                <h1>Studi Kasus Digital: Kafe "Koordinat Temaram"</h1>
+                <p class="subtitle">Materi: Sistem Persamaan Linear Tiga Variabel (SPLTV)</p>
+            </div>
+            <div class="creator-card">
+                <span>Created by</span>
+                <strong>Laras Adhi Anugrahayu</strong>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="info-bar">
+            <div>
+                <strong>Petunjuk:</strong> Pelajari daftar menu platter di halaman 1, lalu gulir ke halaman 2 untuk memecahkan masalah bersama kelompokmu.
+            </div>
+            <a href="kelompok-ungu.pdf" download="Studi_Kasus_Kelompok_Ungu_Kafe_Koordinat_Temaram.pdf" class="btn-download">
+                Unduh PDF
+            </a>
+        </div>
+
+        <div class="pdf-wrapper">
+            <iframe src="kelompok-ungu.pdf" title="Studi Kasus Digital Kelompok Ungu - Kafe Koordinat Temaram"></iframe>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 <strong>Laras Adhi Anugrahayu</strong> &bull; Studi Kasus Digital Matematika SMA Kelas X
+    </footer>
+
+</body>
+</html>
